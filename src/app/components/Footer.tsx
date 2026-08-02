@@ -282,7 +282,7 @@ export function Footer() {
                     color: "#fff",
                   }}
                 >
-                  TRIKARSA RENT CAR
+                  TESTING BRANCHING
                 </div>
                 <div
                   style={{
