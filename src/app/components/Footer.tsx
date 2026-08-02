@@ -240,7 +240,7 @@ export function Footer() {
                 }}
               >
                 <MessageSquare size={22} />
-                CHAT WHATSAPP SEKARANG
+                TESTING DEPLOYMENT
               </a>
               <p
                 className="text-center mt-3"
