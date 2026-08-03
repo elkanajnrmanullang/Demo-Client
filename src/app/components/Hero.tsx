@@ -153,7 +153,7 @@ export function Hero() {
               className="flex flex-wrap gap-4 mt-10"
             >
               <a
-                href="https://wa.me/6281382394412"
+                href="https://wa.me/6283124539137"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-3 px-8 py-4 rounded transition-all duration-200 hover:opacity-90 active:scale-95"
@@ -283,17 +283,17 @@ export function Hero() {
               {/* Phones */}
               <div className="flex flex-col gap-3">
                 <a
-                  href="tel:+6281382394412"
+                  href="tel:+6283124539137"
                   className="flex items-center gap-3 hover:opacity-75 transition-opacity"
                   style={{ textDecoration: "none" }}
                 >
                   <Phone size={14} style={{ color: "#dc2626" }} />
                   <span style={{ fontFamily: "'Inter', sans-serif", fontSize: "14px", color: "#e5e7eb" }}>
-                    +6281382394412
+                    6283124539137
                   </span>
                 </a>
                 <a
-                  href="tel:+6281382394412"
+                  href="tel:+6283124539137"
                   className="flex items-center gap-3 hover:opacity-75 transition-opacity"
                   style={{ textDecoration: "none" }}
                 >
